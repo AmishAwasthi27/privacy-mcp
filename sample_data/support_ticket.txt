@@ -1,0 +1,17 @@
+Support Ticket #TCK-88213
+
+Customer: Priya Nair
+Email: priya.nair@gmail.com
+Phone: +91-9876543210
+Account ID: ACC-55102
+
+Subject: Unable to access premium features after payment
+
+Message: Hi, I upgraded to the premium plan yesterday using my card ending
+in 4417, but I still can't access the premium dashboard. I've tried
+logging out and back in. My order confirmation number is ORD-99281.
+Please help resolve this urgently as I have a client demo tomorrow.
+
+Agent Response: Hi Priya, I've checked your account and see the payment
+went through. I'm escalating this to our billing team. You should have
+access within 2 hours. Sorry for the inconvenience!

@@ -1,0 +1,12 @@
+Insurance Claim Summary
+
+Policy Holder: Rahul Sharma
+Policy Number: POL-9928374
+Claim Number: CLM-772819
+Member ID: MEM-55102
+
+Contact: rahul.sharma@gmail.com, +91-9876543210
+
+Claim Details: Vehicle collision on 14/04/2026. Estimated repair cost: Rs. 85,000.
+Claim Status: Under review.
+Adjuster Notes: Minor front bumper damage, no injuries reported. Photos submitted.

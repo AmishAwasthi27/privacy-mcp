@@ -1,0 +1,8 @@
+Academic Transcript for Priya Nair, Roll Number 20CS1042
+Semester: Spring 2026
+
+Data Structures: A (4 credits)
+Operating Systems: B+ (4 credits)
+Database Systems: A (3 credits)
+Computer Networks: B (3 credits)
+Machine Learning: A+ (4 credits)

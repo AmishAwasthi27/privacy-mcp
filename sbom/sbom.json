@@ -1,0 +1,1243 @@
+{
+  "bomFormat": "CycloneDX-lite",
+  "specNote": "Hand-rolled manifest of direct + transitive (installed) dependencies, inspired by CycloneDX's shape but not validated against the CycloneDX schema. See sbom/README.md before treating this as a formal SBOM for compliance purposes.",
+  "generatedAt": "2026-12-17T17:17:33.537596+00:00",
+  "generatedBy": {
+    "tool": "sbom/generate_sbom.py",
+    "pythonVersion": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39"
+  },
+  "component": {
+    "type": "application",
+    "name": "privacy-mcp",
+    "version": "0.1.0"
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "license": "MIT",
+      "homepage": "Homepage, https://github.com/fastapi/annotated-doc",
+      "purl": "pkg:pypi/annotated-doc@0.0.7",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "license": "MIT",
+      "homepage": "Homepage, https://github.com/annotated-types/annotated-types",
+      "purl": "pkg:pypi/annotated-types@0.8.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "anyio",
+      "version": "4.15.1",
+      "license": "MIT",
+      "homepage": "Documentation, https://anyio.readthedocs.io/en/latest/",
+      "purl": "pkg:pypi/anyio@4.15.1",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "idna",
+        "typing-extensions"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "attrs",
+      "version": "26.1.0",
+      "license": "MIT",
+      "homepage": "Documentation, https://www.attrs.org/",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "blis",
+      "version": "1.3.4",
+      "license": "BSD",
+      "homepage": "https://github.com/explosion/cython-blis",
+      "purl": "pkg:pypi/blis@1.3.4",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "numpy"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "catalogue",
+      "version": "2.0.10",
+      "license": "MIT",
+      "homepage": "https://github.com/explosion/catalogue",
+      "purl": "pkg:pypi/catalogue@2.0.10",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "certifi",
+      "version": "2026.10.18",
+      "license": "MPL-2.0",
+      "homepage": "https://github.com/certifi/python-certifi",
+      "purl": "pkg:pypi/certifi@2026.10.18",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "cffi",
+      "version": "2.1.1",
+      "license": "MIT-0",
+      "homepage": "Documentation, https://cffi.readthedocs.io/",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "pycparser"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "charset-normalizer",
+      "version": "3.5.1",
+      "license": "MIT",
+      "homepage": "Changelog, https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md",
+      "purl": "pkg:pypi/charset-normalizer@3.5.1",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "click",
+      "version": "8.5.0",
+      "license": "BSD-3-Clause",
+      "homepage": "Changes, https://click.palletsprojects.com/page/changes/",
+      "purl": "pkg:pypi/click@8.5.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "cloudpathlib",
+      "version": "0.26.0",
+      "license": "MIT License",
+      "homepage": "Bug Tracker, https://github.com/drivendataorg/cloudpathlib/issues",
+      "purl": "pkg:pypi/cloudpathlib@0.26.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "confection",
+      "version": "1.3.4",
+      "license": "MIT",
+      "homepage": "https://github.com/explosion/confection",
+      "purl": "pkg:pypi/confection@1.3.4",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "cryptography",
+      "version": "50.0.1",
+      "license": "Apache-2.0 OR BSD-3-Clause",
+      "homepage": "changelog, https://cryptography.io/en/latest/changelog/",
+      "purl": "pkg:pypi/cryptography@50.0.1",
+      "category": "Core (required for Phase 1)",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "cffi"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cymem",
+      "version": "2.0.16",
+      "license": "MIT",
+      "homepage": "https://github.com/explosion/cymem",
+      "purl": "pkg:pypi/cymem@2.0.16",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "et_xmlfile",
+      "version": "2.0.0",
+      "license": "MIT",
+      "homepage": "https://foss.heptapod.net/openpyxl/et_xmlfile",
+      "purl": "pkg:pypi/et_xmlfile@2.0.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "filelock",
+      "version": "4.6.1",
+      "license": "MIT",
+      "homepage": "Changelog, https://py-filelock.readthedocs.io/en/latest/changelog.html",
+      "purl": "pkg:pypi/filelock@4.6.1",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "h11",
+      "version": "0.16.0",
+      "license": "MIT",
+      "homepage": "https://github.com/python-hyper/h11",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "httpcore2",
+      "version": "2.13.1",
+      "license": "BSD-3-Clause",
+      "homepage": "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpcore2/CHANGELOG.md",
+      "purl": "pkg:pypi/httpcore2@2.13.1",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "h11",
+        "truststore"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "httpx2",
+      "version": "2.13.1",
+      "license": "BSD-3-Clause",
+      "homepage": "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpx2/CHANGELOG.md",
+      "purl": "pkg:pypi/httpx2@2.13.1",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "anyio",
+        "httpcore2",
+        "idna",
+        "truststore"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "idna",
+      "version": "3.20",
+      "license": "BSD-3-Clause",
+      "homepage": "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md",
+      "purl": "pkg:pypi/idna@3.20",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "iniconfig",
+      "version": "2.3.0",
+      "license": "MIT",
+      "homepage": "Homepage, https://github.com/pytest-dev/iniconfig",
+      "purl": "pkg:pypi/iniconfig@2.3.0",
+      "category": "transitive",
+      "runtimeDependency": false,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "jaraco.classes",
+      "version": "3.4.0",
+      "license": "MIT License",
+      "homepage": "https://github.com/jaraco/jaraco.classes",
+      "purl": "pkg:pypi/jaraco.classes@3.4.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "more-itertools"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jaraco.context",
+      "version": "6.1.2",
+      "license": "MIT",
+      "homepage": "Source, https://github.com/jaraco/jaraco.context",
+      "purl": "pkg:pypi/jaraco.context@6.1.2",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "jaraco.functools",
+      "version": "4.6.0",
+      "license": "MIT",
+      "homepage": "Source, https://github.com/jaraco/jaraco.functools",
+      "purl": "pkg:pypi/jaraco.functools@4.6.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "more-itertools"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jeepney",
+      "version": "0.9.0",
+      "license": "MIT",
+      "homepage": "Documentation, https://jeepney.readthedocs.io/en/latest/",
+      "purl": "pkg:pypi/jeepney@0.9.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "license": "BSD License",
+      "homepage": "Changes, https://jinja.palletsprojects.com/changes/",
+      "purl": "pkg:pypi/jinja2@3.1.6",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "markupsafe"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "license": "MIT",
+      "homepage": "Homepage, https://github.com/python-jsonschema/jsonschema",
+      "purl": "pkg:pypi/jsonschema@4.26.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "attrs",
+        "jsonschema-specifications",
+        "referencing",
+        "rpds-py"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "license": "MIT",
+      "homepage": "Documentation, https://jsonschema-specifications.readthedocs.io/",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "referencing"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "keyring",
+      "version": "25.7.0",
+      "license": "MIT",
+      "homepage": "Source, https://github.com/jaraco/keyring",
+      "purl": "pkg:pypi/keyring@25.7.0",
+      "category": "Strongly recommended (OS-keychain-backed vault encryption \u2014 spec section 7)",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "jaraco-classes",
+        "jaraco-context",
+        "jaraco-functools",
+        "jeepney",
+        "secretstorage"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lxml",
+      "version": "6.1.3",
+      "license": "BSD-3-Clause",
+      "homepage": "https://lxml.de/",
+      "purl": "pkg:pypi/lxml@6.1.3",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "markdown-it-py",
+      "version": "4.2.0",
+      "license": "MIT License",
+      "homepage": "Documentation, https://markdown-it-py.readthedocs.io",
+      "purl": "pkg:pypi/markdown-it-py@4.2.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "mdurl"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "MarkupSafe",
+      "version": "3.0.3",
+      "license": "BSD-3-Clause",
+      "homepage": "Donate, https://palletsprojects.com/donate",
+      "purl": "pkg:pypi/markupsafe@3.0.3",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "mcp",
+      "version": "2.3.0",
+      "license": "MIT",
+      "homepage": "Homepage, https://modelcontextprotocol.io",
+      "purl": "pkg:pypi/mcp@2.3.0",
+      "category": "Core (required for Phase 1)",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "anyio",
+        "httpx2",
+        "jsonschema",
+        "mcp-types",
+        "opentelemetry-api",
+        "pydantic",
+        "pyjwt",
+        "python-multipart",
+        "sse-starlette",
+        "starlette",
+        "typing-extensions",
+        "typing-inspection",
+        "uvicorn"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mcp-types",
+      "version": "2.3.0",
+      "license": "MIT",
+      "homepage": "Homepage, https://modelcontextprotocol.io",
+      "purl": "pkg:pypi/mcp-types@2.3.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "pydantic",
+        "typing-extensions"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "license": "MIT License",
+      "homepage": "Homepage, https://github.com/executablebooks/mdurl",
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "more-itertools",
+      "version": "11.2.1",
+      "license": "MIT",
+      "homepage": "Documentation, https://more-itertools.readthedocs.io/en/stable/",
+      "purl": "pkg:pypi/more-itertools@11.2.1",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "murmurhash",
+      "version": "1.0.16",
+      "license": "MIT",
+      "homepage": "https://github.com/explosion/murmurhash",
+      "purl": "pkg:pypi/murmurhash@1.0.16",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "numpy",
+      "version": "2.5.3",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "homepage": "homepage, https://numpy.org",
+      "purl": "pkg:pypi/numpy@2.5.3",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "license": "MIT",
+      "homepage": "https://openpyxl.readthedocs.io",
+      "purl": "pkg:pypi/openpyxl@3.1.5",
+      "category": "Phase 2: Excel and Word input support",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "et-xmlfile"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "opentelemetry-api",
+      "version": "1.45.0",
+      "license": "Apache-2.0",
+      "homepage": "Homepage, https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-api",
+      "purl": "pkg:pypi/opentelemetry-api@1.45.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "typing-extensions"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "packaging",
+      "version": "26.3",
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "homepage": "Documentation, https://packaging.pypa.io/",
+      "purl": "pkg:pypi/packaging@26.3",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "pandas",
+      "version": "3.0.5",
+      "license": "BSD License",
+      "homepage": "homepage, https://pandas.pydata.org",
+      "purl": "pkg:pypi/pandas@3.0.5",
+      "category": "Core (required for Phase 1)",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "numpy",
+        "python-dateutil"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pdf2image",
+      "version": "1.17.0",
+      "license": "MIT",
+      "homepage": "https://github.com/Belval/pdf2image",
+      "purl": "pkg:pypi/pdf2image@1.17.0",
+      "category": "Optional \u2014 only needed for scanned-document OCR support (spec section 7/17)",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "pillow"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pdfminer.six",
+      "version": "20260107",
+      "license": "MIT",
+      "homepage": "Homepage, https://github.com/pdfminer/pdfminer.six",
+      "purl": "pkg:pypi/pdfminer.six@20260107",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "charset-normalizer",
+        "cryptography"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pdfplumber",
+      "version": "0.11.10",
+      "license": "MIT License",
+      "homepage": "https://github.com/jsvine/pdfplumber",
+      "purl": "pkg:pypi/pdfplumber@0.11.10",
+      "category": "Core (required for Phase 1)",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "pdfminer-six",
+        "pillow",
+        "pypdfium2"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "phonenumbers",
+      "version": "9.0.45",
+      "license": "Apache-2.0",
+      "homepage": "homepage, https://github.com/daviddrysdale/python-phonenumbers",
+      "purl": "pkg:pypi/phonenumbers@9.0.45",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "pillow",
+      "version": "13.0.0.post1",
+      "license": "MIT-CMU",
+      "homepage": "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+      "purl": "pkg:pypi/pillow@13.0.0.post1",
+      "category": "Optional \u2014 only needed for scanned-document OCR support (spec section 7/17)",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "pluggy",
+      "version": "1.6.0",
+      "license": "MIT",
+      "homepage": "",
+      "purl": "pkg:pypi/pluggy@1.6.0",
+      "category": "transitive",
+      "runtimeDependency": false,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "preshed",
+      "version": "3.0.16",
+      "license": "MIT",
+      "homepage": "https://github.com/explosion/preshed",
+      "purl": "pkg:pypi/preshed@3.0.16",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "cymem",
+        "murmurhash"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "presidio_analyzer",
+      "version": "2.2.364",
+      "license": "MIT",
+      "homepage": "Homepage, https://github.com/data-privacy-stack/presidio",
+      "purl": "pkg:pypi/presidio_analyzer@2.2.364",
+      "category": "Core (required for Phase 1)",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "click",
+        "numpy",
+        "phonenumbers",
+        "pydantic",
+        "pyyaml",
+        "regex",
+        "spacy",
+        "tldextract"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "presidio_anonymizer",
+      "version": "2.2.364",
+      "license": "MIT",
+      "homepage": "Homepage, https://github.com/data-privacy-stack/presidio",
+      "purl": "pkg:pypi/presidio_anonymizer@2.2.364",
+      "category": "Core (required for Phase 1)",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "cryptography"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pycparser",
+      "version": "3.0",
+      "license": "BSD-3-Clause",
+      "homepage": "Homepage, https://github.com/eliben/pycparser",
+      "purl": "pkg:pypi/pycparser@3.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.13.5",
+      "license": "MIT",
+      "homepage": "Homepage, https://github.com/pydantic/pydantic",
+      "purl": "pkg:pypi/pydantic@2.13.5",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "annotated-types",
+        "pydantic-core",
+        "typing-extensions",
+        "typing-inspection"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pydantic_core",
+      "version": "2.46.5",
+      "license": "MIT",
+      "homepage": "https://github.com/pydantic/pydantic",
+      "purl": "pkg:pypi/pydantic_core@2.46.5",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "typing-extensions"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Pygments",
+      "version": "2.21.0",
+      "license": "BSD-2-Clause",
+      "homepage": "Homepage, https://pygments.org",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "PyJWT",
+      "version": "2.15.0",
+      "license": "MIT",
+      "homepage": "Homepage, https://github.com/jpadilla/pyjwt",
+      "purl": "pkg:pypi/pyjwt@2.15.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "pypdfium2",
+      "version": "5.14.0",
+      "license": "BSD-3-Clause, Apache-2.0, dependency licenses",
+      "homepage": "https://github.com/pypdfium2-team/pypdfium2",
+      "purl": "pkg:pypi/pypdfium2@5.14.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "pytesseract",
+      "version": "0.3.13",
+      "license": "Apache License 2.0",
+      "homepage": "https://github.com/madmaze/pytesseract",
+      "purl": "pkg:pypi/pytesseract@0.3.13",
+      "category": "Optional \u2014 only needed for scanned-document OCR support (spec section 7/17)",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "packaging",
+        "pillow"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pytest",
+      "version": "9.1.1",
+      "license": "MIT",
+      "homepage": "Changelog, https://docs.pytest.org/en/stable/changelog.html",
+      "purl": "pkg:pypi/pytest@9.1.1",
+      "category": "Dev / testing",
+      "runtimeDependency": false,
+      "dependsOn": [
+        "iniconfig",
+        "packaging",
+        "pluggy",
+        "pygments"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "license": "Dual License",
+      "homepage": "https://github.com/dateutil/dateutil",
+      "purl": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "six"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "python-docx",
+      "version": "1.2.0",
+      "license": "MIT",
+      "homepage": "Changelog, https://github.com/python-openxml/python-docx/blob/master/HISTORY.rst",
+      "purl": "pkg:pypi/python-docx@1.2.0",
+      "category": "Phase 2: Excel and Word input support",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "lxml",
+        "typing-extensions"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "python-multipart",
+      "version": "0.0.32",
+      "license": "Apache-2.0",
+      "homepage": "Homepage, https://github.com/Kludex/python-multipart",
+      "purl": "pkg:pypi/python-multipart@0.0.32",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "license": "MIT",
+      "homepage": "https://pyyaml.org/",
+      "purl": "pkg:pypi/pyyaml@6.0.3",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "referencing",
+      "version": "0.37.0",
+      "license": "MIT",
+      "homepage": "Documentation, https://referencing.readthedocs.io/",
+      "purl": "pkg:pypi/referencing@0.37.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "attrs",
+        "rpds-py"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "regex",
+      "version": "2026.12.10",
+      "license": "Apache-2.0 AND CNRI-Python",
+      "homepage": "Homepage, https://github.com/mrabarnett/mrab-regex",
+      "purl": "pkg:pypi/regex@2026.12.10",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "reportlab",
+      "version": "5.0.1",
+      "license": "BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.",
+      "homepage": "https://www.reportlab.com/",
+      "purl": "pkg:pypi/reportlab@5.0.1",
+      "category": "Dev / testing",
+      "runtimeDependency": false,
+      "dependsOn": [
+        "charset-normalizer",
+        "pillow"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "requests",
+      "version": "2.34.2",
+      "license": "Apache-2.0",
+      "homepage": "Documentation, https://requests.readthedocs.io",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "certifi",
+        "charset-normalizer",
+        "idna",
+        "urllib3"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "requests-file",
+      "version": "3.0.1",
+      "license": "Apache 2.0",
+      "homepage": "Homepage, https://codeberg.org/dashea/requests-file",
+      "purl": "pkg:pypi/requests-file@3.0.1",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "requests"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rich",
+      "version": "15.0.0",
+      "license": "MIT",
+      "homepage": "Documentation, https://rich.readthedocs.io/en/latest/",
+      "purl": "pkg:pypi/rich@15.0.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "markdown-it-py",
+        "pygments"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rpds-py",
+      "version": "2026.6.3",
+      "license": "MIT",
+      "homepage": "Documentation, https://rpds.readthedocs.io/",
+      "purl": "pkg:pypi/rpds-py@2026.6.3",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "SecretStorage",
+      "version": "3.5.0",
+      "license": "BSD-3-Clause",
+      "homepage": "Homepage, https://github.com/mitya57/secretstorage",
+      "purl": "pkg:pypi/secretstorage@3.5.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "cryptography",
+        "jeepney"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "setuptools",
+      "version": "84.2.1",
+      "license": "MIT",
+      "homepage": "Source, https://github.com/pypa/setuptools",
+      "purl": "pkg:pypi/setuptools@84.2.1",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "shellingham",
+      "version": "1.5.4",
+      "license": "ISC License",
+      "homepage": "https://github.com/sarugaku/shellingham",
+      "purl": "pkg:pypi/shellingham@1.5.4",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "six",
+      "version": "1.17.0",
+      "license": "MIT",
+      "homepage": "https://github.com/benjaminp/six",
+      "purl": "pkg:pypi/six@1.17.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "smart_open",
+      "version": "10.0.5",
+      "license": "MIT",
+      "homepage": "Repository, https://github.com/piskvorky/smart_open",
+      "purl": "pkg:pypi/smart_open@10.0.5",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "wrapt"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spacy",
+      "version": "3.8.16",
+      "license": "MIT",
+      "homepage": "https://spacy.io",
+      "purl": "pkg:pypi/spacy@3.8.16",
+      "category": "Core (required for Phase 1)",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "catalogue",
+        "click",
+        "confection",
+        "cymem",
+        "jinja2",
+        "murmurhash",
+        "numpy",
+        "packaging",
+        "preshed",
+        "pydantic",
+        "requests",
+        "setuptools",
+        "spacy-legacy",
+        "spacy-loggers",
+        "srsly",
+        "thinc",
+        "tqdm",
+        "typer",
+        "wasabi",
+        "weasel"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spacy-legacy",
+      "version": "3.0.12",
+      "license": "MIT",
+      "homepage": "https://spacy.io",
+      "purl": "pkg:pypi/spacy-legacy@3.0.12",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "spacy-loggers",
+      "version": "1.0.5",
+      "license": "MIT",
+      "homepage": "https://github.com/explosion/spacy-loggers",
+      "purl": "pkg:pypi/spacy-loggers@1.0.5",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "srsly",
+      "version": "2.5.6",
+      "license": "MIT",
+      "homepage": "https://github.com/explosion/srsly",
+      "purl": "pkg:pypi/srsly@2.5.6",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "catalogue"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "sse-starlette",
+      "version": "3.4.11",
+      "license": "BSD-3-Clause",
+      "homepage": "Homepage, https://github.com/sysid/sse-starlette",
+      "purl": "pkg:pypi/sse-starlette@3.4.11",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "anyio",
+        "starlette"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "starlette",
+      "version": "1.7.0",
+      "license": "BSD-3-Clause",
+      "homepage": "Homepage, https://github.com/Kludex/starlette",
+      "purl": "pkg:pypi/starlette@1.7.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "anyio"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "thinc",
+      "version": "8.3.14",
+      "license": "MIT",
+      "homepage": "https://github.com/explosion/thinc",
+      "purl": "pkg:pypi/thinc@8.3.14",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "blis",
+        "catalogue",
+        "confection",
+        "cymem",
+        "murmurhash",
+        "numpy",
+        "packaging",
+        "preshed",
+        "pydantic",
+        "setuptools",
+        "srsly",
+        "wasabi"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tldextract",
+      "version": "5.4.0",
+      "license": "BSD-3-Clause",
+      "homepage": "Homepage, https://github.com/john-kurkowski/tldextract",
+      "purl": "pkg:pypi/tldextract@5.4.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "filelock",
+        "idna",
+        "requests",
+        "requests-file"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tqdm",
+      "version": "4.70.2",
+      "license": "MPL-2.0 AND MIT",
+      "homepage": "homepage, https://tqdm.github.io",
+      "purl": "pkg:pypi/tqdm@4.70.2",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "truststore",
+      "version": "0.10.4",
+      "license": "MIT",
+      "homepage": "Documentation, https://truststore.readthedocs.io",
+      "purl": "pkg:pypi/truststore@0.10.4",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "typer",
+      "version": "0.29.4",
+      "license": "MIT",
+      "homepage": "Homepage, https://github.com/fastapi/typer",
+      "purl": "pkg:pypi/typer@0.29.4",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "annotated-doc",
+        "pydantic",
+        "rich",
+        "shellingham"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "license": "PSF-2.0",
+      "homepage": "Bug Tracker, https://github.com/python/typing_extensions/issues",
+      "purl": "pkg:pypi/typing_extensions@4.16.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "typing-inspection",
+      "version": "0.4.4",
+      "license": "MIT",
+      "homepage": "Homepage, https://github.com/pydantic/typing-inspection",
+      "purl": "pkg:pypi/typing-inspection@0.4.4",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "typing-extensions"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "license": "MIT",
+      "homepage": "Changelog, https://github.com/urllib3/urllib3/blob/main/CHANGES.rst",
+      "purl": "pkg:pypi/urllib3@2.8.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "uvicorn",
+      "version": "0.54.0",
+      "license": "BSD-3-Clause",
+      "homepage": "Changelog, https://uvicorn.dev/release-notes",
+      "purl": "pkg:pypi/uvicorn@0.54.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "click",
+        "h11"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "wasabi",
+      "version": "1.1.3",
+      "license": "MIT",
+      "homepage": "https://github.com/explosion/wasabi",
+      "purl": "pkg:pypi/wasabi@1.1.3",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "library",
+      "name": "weasel",
+      "version": "1.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/explosion/weasel/",
+      "purl": "pkg:pypi/weasel@1.1.0",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": [
+        "click",
+        "cloudpathlib",
+        "confection",
+        "httpx2",
+        "packaging",
+        "pydantic",
+        "smart-open",
+        "srsly",
+        "typer",
+        "wasabi"
+      ]
+    },
+    {
+      "type": "library",
+      "name": "wrapt",
+      "version": "2.5.2",
+      "license": "BSD-2-Clause",
+      "homepage": "Homepage, https://github.com/GrahamDumpleton/wrapt",
+      "purl": "pkg:pypi/wrapt@2.5.2",
+      "category": "transitive",
+      "runtimeDependency": true,
+      "dependsOn": []
+    },
+    {
+      "type": "data-model",
+      "name": "en_core_web_sm",
+      "version": "3.8.0",
+      "source_url": "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+      "purpose": "spaCy NER model used by Presidio for PII entity detection (privacy_engine/detectors/pii_detector.py)",
+      "category": "Core (required for Phase 1)",
+      "runtimeDependency": true
+    }
+  ],
+  "unresolvedDependencies": []
+}

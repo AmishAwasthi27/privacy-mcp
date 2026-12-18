@@ -1,0 +1,9 @@
+# Store text with LF so install.sh runs on macOS/Linux (`curl ... | sh`).
+* text=auto eol=lf
+*.ps1 text eol=crlf
+
+# Never touch binary documents (test fixtures with exact byte content).
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.png binary

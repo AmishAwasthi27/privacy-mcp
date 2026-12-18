@@ -1,0 +1,12 @@
+Discharge Summary for Rahul Sharma, Patient ID: PT-88213
+
+Attending Physician: Dr. Anita Verma
+Hospital: Apollo Hospitals, Mumbai
+Date of Admission: 12/04/2026
+Contact: 9876543210
+
+Diagnosis: Type 2 Diabetes Mellitus with mild hypertension.
+Medications prescribed: Metformin 500mg twice daily, Amlodipine 5mg once daily.
+Lab Results: HbA1c 7.8%, Fasting Glucose 142 mg/dL, Blood Pressure 138/88 mmHg.
+
+Follow-up recommended in 4 weeks.

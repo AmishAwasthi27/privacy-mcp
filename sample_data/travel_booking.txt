@@ -1,0 +1,12 @@
+Flight Booking Confirmation
+
+Passenger: Rahul Sharma
+Booking Reference: BKG-772819
+Passport Number: N1234567
+
+Flight: AI 202, Bangalore to Delhi, 15/05/2026
+Seat: 14A
+
+Emergency Contact: Priya Nair, +91-9876543210
+
+Total Fare: Rs. 8,500

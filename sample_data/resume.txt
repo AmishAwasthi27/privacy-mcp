@@ -1,0 +1,20 @@
+Rahul Sharma
+Bangalore, India | rahul.sharma@gmail.com | +91-9876543210 | linkedin.com/in/rahulsharma
+
+SUMMARY
+Software engineer with 6 years of experience in backend systems and distributed databases.
+
+EXPERIENCE
+Senior Software Engineer, Flipkart, Bangalore (2022 - Present)
+- Led a team of 5 engineers building the payments reconciliation platform.
+- Reduced transaction processing latency by 40%.
+
+Software Engineer, Infosys, Pune (2019 - 2022)
+- Built internal tools for supply chain analytics.
+
+EDUCATION
+B.Tech in Computer Science, IIT Bombay, 2019
+CGPA: 8.7/10
+
+REFERENCES
+Available upon request. Previous manager: Anita Verma, anita.verma@flipkart.com, +91-9123456789

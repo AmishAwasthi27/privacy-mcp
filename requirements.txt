@@ -1,0 +1,29 @@
+# Core (required for Phase 1)
+presidio-analyzer==2.2.364
+presidio-anonymizer==2.2.364
+spacy==3.8.16
+cryptography>=46.0.6
+pdfplumber>=0.11.9
+mcp>=2.2.0
+
+# Phase 2: Excel and Word input support
+openpyxl>=3.1
+python-docx>=1.1
+
+# spaCy model — pinned separately since it's installed as a direct wheel,
+# not a normal PyPI dependency:
+# pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+
+# Strongly recommended (OS-keychain-backed vault encryption — spec section 7)
+keyring>=25.0
+
+# Optional — only needed for scanned-document OCR support (spec section 7/17)
+pytesseract>=0.3.13
+pillow>=12.1.1
+pdf2image>=1.17.0
+# pdf2image also requires the system package `poppler-utils`
+# pytesseract also requires the system package `tesseract-ocr`
+
+# Dev / testing
+pytest>=9.1.1
+reportlab>=4.0  # only used to generate test PDFs in security_tests/

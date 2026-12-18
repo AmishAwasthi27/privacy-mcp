@@ -1,0 +1,17 @@
+SERVICE AGREEMENT
+
+This Agreement is entered into between Rahul Sharma ("Client"), residing at
+42 MG Road, Bangalore, and Priya Consulting Services ("Contractor"),
+represented by Priya Nair.
+
+Effective Date: 01/05/2026
+Contract Value: Rs. 500,000
+
+Clause 3.1 (Confidentiality): The Contractor agrees to keep all Client
+information confidential for a period of 3 years following termination.
+
+Clause 5.2 (Termination): Either party may terminate this agreement with
+30 days written notice. Contact: rahul.sharma@gmail.com, +91-9876543210.
+
+Clause 7.1 (Indemnification): The Contractor shall indemnify the Client
+against any claims arising from breach of this agreement.

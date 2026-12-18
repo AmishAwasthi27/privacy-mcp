@@ -1,0 +1,13 @@
+Property Sale Agreement
+
+Seller: Rahul Sharma
+Buyer: Priya Nair
+Property ID: PROP-88213
+Address: Flat 402, Sunrise Towers, Whitefield, Bangalore
+
+Sale Price: Rs. 85,00,000
+Booking Amount Paid: Rs. 5,00,000
+
+Agent: Amit Verma, Contact: amit.verma@realty.com, +91-9988776655
+
+Terms: Possession to be handed over within 90 days of full payment.
